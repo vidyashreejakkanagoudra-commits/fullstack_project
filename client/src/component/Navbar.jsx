@@ -4,7 +4,7 @@ const Navbar = () => {
   const location = useLocation();
   const navigate = useNavigate();
 
-  // ✅ Treat these as PUBLIC pages
+  
   const publicRoutes = ["/", "/about", "/contact"];
   const isPublicPage = publicRoutes.includes(location.pathname);
 
